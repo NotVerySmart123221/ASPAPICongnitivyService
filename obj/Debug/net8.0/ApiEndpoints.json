@@ -1,0 +1,23 @@
+[
+  {
+    "ContainingType": "TranslatorService.Controllers.TranslatorController",
+    "Method": "Translate",
+    "RelativePath": "api/{to}/{text}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "to",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "text",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
